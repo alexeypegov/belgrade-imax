@@ -95,7 +95,7 @@ titleCell theme value =
                     el [] (text "Greška...")
 
         Nothing ->
-            el [ Font.color theme.light ] (text "• • •")
+            el [ width fill, centerX, Font.color theme.light ] (text "• • •")
 
 
 availableBlock : Theme -> SessionDetails -> Element msg
